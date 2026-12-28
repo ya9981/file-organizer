@@ -12,3 +12,12 @@ A dark-mode desktop GUI built with **CustomTkinter** to sort top-level files in 
 ```bash
 pip install -r requirements.txt
 python organizer.py
+
+## Installation & Usage
+
+### Option 1: Open Source (Python)
+```bash
+git clone [https://github.com/ya9981/file-organizer.git](https://github.com/ya9981/file-organizer.git)
+cd file-organizer
+pip install -r requirements.txt
+python organizer.py
